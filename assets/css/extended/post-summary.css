@@ -1,0 +1,8 @@
+.post-entry .entry-content {
+    display: block;
+    -webkit-line-clamp: unset;
+}
+
+.post-entry .entry-content p {
+    white-space: pre-line;
+}
